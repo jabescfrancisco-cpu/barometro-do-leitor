@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barómetro do Leitor | Jornal de Economia &amp; Finanças</title>
+  <meta name="description" content="Inquérito aos leitores do Jornal de Economia & Finanças: 16 perguntas, cerca de 5 minutos, respostas anónimas.">
+  <meta property="og:title" content="Diga-nos o que pensa do seu jornal">
+  <meta property="og:description" content="Inquérito aos leitores do Jornal de Economia & Finanças. Cerca de 5 minutos, respostas anónimas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="./"><img class="logo" alt="Jornal de Economia &amp; Finanças" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'marca-texto',innerHTML:'Economia <b>&amp;Finanças</b>'}))"></a>
+    <p class="topo-data" id="data-hoje"></p>
+  </header>
+
+  <main>
+    <section class="capa">
+      <div>
+        <p class="etiqueta">Barómetro do Leitor</p>
+        <h1>Diga-nos o que pensa do seu jornal.</h1>
+        <p class="entrada">São 16 perguntas e cerca de 5 minutos. As respostas são anónimas e ajudam a redacção a decidir o que melhorar nas próximas edições.</p>
+        <div class="capa-accoes">
+          <a class="botao" href="#inquerito">Responder ao inquérito</a>
+          <p class="contador" id="contador" aria-live="polite" hidden><strong id="contador-n">0</strong> <span id="contador-txt">leitores já responderam</span></p>
+        </div>
+      </div>
+      <aside class="capa-nota" aria-labelledby="sobre-titulo">
+        <h2 id="sobre-titulo">O que vamos perguntar</h2>
+        <ul>
+          <li><strong>Como lê o jornal</strong><span>Com que frequência e em que formato.</span></li>
+          <li><strong>O que acha dele</strong><span>Rigor, actualidade, linguagem, preço e onde o encontra.</span></li>
+          <li><strong>O que quer ler</strong><span>Os temas que mais lhe interessam.</span></li>
+          <li><strong>Como nos compara</strong><span>A sua opinião sobre outros jornais de economia.</span></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="inquerito" id="inquerito">
+      <div class="inquerito-dentro">
+        <h2>Inquérito aos leitores</h2>
+        <p class="apoio">As perguntas com asterisco são obrigatórias. Pode voltar atrás em qualquer página antes de enviar.</p>
+        <div class="moldura-form">
+          <iframe id="formulario" title="Inquérito de satisfação dos leitores do Jornal de Economia &amp; Finanças" loading="lazy">A carregar o inquérito...</iframe>
+        </div>
+        <p class="alternativa">Se o inquérito não aparecer, <a id="formulario-link" href="#" target="_blank" rel="noopener">abra-o numa nova janela</a>.</p>
+      </div>
+    </section>
+
+    <section class="passos" aria-label="O que acontece às respostas">
+      <div>
+        <span class="n">1</span>
+        <h3>Responde</h3>
+        <p>Não pedimos nome, e-mail nem telefone. Cada resposta entra sem identificação.</p>
+      </div>
+      <div>
+        <span class="n">2</span>
+        <h3>A redacção lê</h3>
+        <p>A equipa do jornal acompanha os resultados à medida que chegam, incluindo os comentários escritos.</p>
+      </div>
+      <div>
+        <span class="n">3</span>
+        <h3>Os resultados contam</h3>
+        <p>As respostas ajudam a equipa a decidir temas, formato e distribuição das próximas edições.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-dentro">
+      <span>Jornal de Economia &amp; Finanças, Edições Novembro, Luanda.</span>
+      <a href="painel.html">Área reservada à equipa</a>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="publico.js"></script>
+</body>
+</html>

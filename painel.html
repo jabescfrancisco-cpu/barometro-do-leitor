@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Barómetro do Leitor | Área reservada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div id="aviso-demo" class="aviso-demo" hidden>
+    Está a ver dados de demonstração, inventados para mostrar o painel. Para ver as respostas reais, ligue o painel ao formulário (instruções no README do projecto).
+  </div>
+
+  <section id="porta" class="porta" hidden>
+    <div class="porta-caixa">
+      <a class="marca" href="index.html"><img class="logo" alt="Jornal de Economia &amp; Finanças" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'marca-texto',innerHTML:'Economia <b>&amp;Finanças</b>'}))"></a>
+      <h1>Barómetro do Leitor</h1>
+      <p>Área reservada à equipa do jornal. Introduza a chave de acesso para ver as respostas.</p>
+      <form id="porta-form" autocomplete="on">
+        <label for="chave">Chave de acesso</label>
+        <input id="chave" name="chave" type="password" autocomplete="current-password" required>
+        <label class="lembrar"><input type="checkbox" id="lembrar"> Lembrar neste dispositivo</label>
+        <button class="botao" type="submit">Entrar</button>
+        <p id="porta-erro" class="porta-erro" role="alert"></p>
+      </form>
+      <p class="porta-rodape"><button type="button" class="ligacao" id="ver-demo" hidden>Ver o painel com dados de demonstração</button></p>
+    </div>
+  </section>
+
+  <div id="app" hidden>
+    <header class="cabeca">
+      <div class="cabeca-linha">
+        <a class="marca" href="index.html" title="Página pública do inquérito"><img class="logo" alt="Jornal de Economia &amp; Finanças" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'marca-texto',innerHTML:'Economia <b>&amp;Finanças</b>'}))"></a>
+        <div>
+          <p class="nome-painel">Barómetro do Leitor</p>
+          <p id="edicao" class="edicao"></p>
+        </div>
+        <div class="cabeca-accoes">
+          <span id="estado" class="estado"></span>
+          <button type="button" class="botao-leve" id="btn-actualizar">Actualizar</button>
+          <button type="button" class="botao-leve" id="btn-exportar">Exportar CSV</button>
+          <button type="button" class="botao-leve" id="btn-sair">Sair</button>
+        </div>
+      </div>
+      <div class="ticker">
+        <span class="ticker-tag">Última hora</span>
+        <div class="ticker-janela" aria-live="off"><div id="ticker-faixa" class="ticker-faixa"></div></div>
+      </div>
+      <nav class="seccoes" aria-label="Secções do painel">
+        <button type="button" data-seccao="primeira" aria-selected="true">Primeira página</button>
+        <button type="button" data-seccao="satisfacao" aria-selected="false">Satisfação</button>
+        <button type="button" data-seccao="leitores" aria-selected="false">Leitores</button>
+        <button type="button" data-seccao="conteudos" aria-selected="false">Conteúdos</button>
+        <button type="button" data-seccao="concorrencia" aria-selected="false">Concorrência</button>
+        <button type="button" data-seccao="vozes" aria-selected="false">Vozes dos leitores</button>
+        <button type="button" data-seccao="todas" aria-selected="false">Todas as perguntas</button>
+      </nav>
+      <div class="filtros">
+        <label>Período<select id="f-periodo"></select></label>
+        <label>Província<select id="f-provincia"></select></label>
+        <label>Idade<select id="f-idade"></select></label>
+        <label>Frequência de leitura<select id="f-frequencia"></select></label>
+        <button type="button" class="botao-leve" id="limpar-filtros">Limpar filtros</button>
+        <span id="resumo-filtro" class="resumo-filtro"></span>
+      </div>
+    </header>
+    <main id="conteudo" class="conteudo"></main>
+  </div>
+
+  <div id="dica" class="dica" role="tooltip" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="graficos.js"></script>
+  <script src="painel.js"></script>
+</body>
+</html>
